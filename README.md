@@ -4,6 +4,8 @@
 
 A portfolio-ready ASP.NET Core MVC application for optical lens ordering, workflow tracking, and custom lens request management.
 
+**Tech stack:** C# · ASP.NET Core MVC · SQL Server
+
 ## Overview
 
 AdelLens Ordering Portal is a business-oriented web application built for operational workflows around optical lens orders, custom requests, status tracking, and back-office configuration.
