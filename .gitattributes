@@ -1,0 +1,7 @@
+# Third-party front-end files (admin theme, Bootstrap, jQuery) are not this
+# project's own code - keep them out of GitHub's language statistics so the
+# repository is shown as what it is: a C# / ASP.NET Core project.
+HamrahanSystem/HamrahanSystem.Presntation/wwwroot/assets/** linguist-vendored
+HamrahanSystem/HamrahanSystem.Presntation/wwwroot/lib/** linguist-vendored
+HamrahanSystem/Fastreport/** linguist-vendored
+HamrahanSystem/Packages/** linguist-vendored
