@@ -175,16 +175,19 @@ Administrative configuration screen for managing design type definitions and rel
 - The UI remains primarily Persian because it reflects the original production-facing business workflow
 - Portfolio-facing documentation and setup instructions are written in English
 
-## Contribution Highlights
+## My Contribution
 
-This portfolio version showcases work around:
+Built by a 5-person team at Hamrahan System Gohar; the app is still in use by the client. The areas below are the ones I worked on:
 
-- Running and validating the application locally
-- Packaging a local SQL-backed demo for external reviewers
-- Preparing a public GitHub-safe version of the project
-- Improving setup clarity and demo readiness
-- Fixing runtime issues discovered during testing
+- **Custom lens ordering** - the custom lens order form and the screens that configure what can be ordered (brands, lens types, materials, coatings, indexes, sphere/cylinder ranges).
+  Code: [`OrdersController.cs`](HamrahanSystem/HamrahanSystem.Presntation/Controllers/OrdersController.cs), [`CustomLensOrder.cshtml`](HamrahanSystem/HamrahanSystem.Presntation/Views/Orders/CustomLensOrder.cshtml), the `CustomLens*Controller.cs` files in [`Controllers/`](HamrahanSystem/HamrahanSystem.Presntation/Controllers)
+- **Order workflow** *(built together with a teammate)* - the steps an order moves through, the conditions between steps, and the questions asked when an order is moved to the next step.
+  Code: [`ProcessController.cs`](HamrahanSystem/HamrahanSystem.Presntation/Controllers/ProcessController.cs), [`StepsController.cs`](HamrahanSystem/HamrahanSystem.Presntation/Controllers/StepsController.cs), [`Views/Process/`](HamrahanSystem/HamrahanSystem.Presntation/Views/Process)
+- **Reports and automatic printing** *(built together with a teammate)* - the custom-lens order sheet prints automatically once an order is saved, plus stock and warranty reports (FastReport) and a print-settings page.
+  Code: [`CustomLensAutoPrintService.cs`](HamrahanSystem/HamrahanSystem.Presntation/Services/CustomLensAutoPrintService.cs), [`CustomLensPrintSettingsService.cs`](HamrahanSystem/HamrahanSystem.Presntation/Services/CustomLensPrintSettingsService.cs), [`Reports/`](HamrahanSystem/HamrahanSystem.Presntation/Reports)
+- **Users and permissions** - user management, roles, and which role can open which part of the app.
+  Code: [`UsersController.cs`](HamrahanSystem/HamrahanSystem.Presntation/Controllers/UsersController.cs), [`RolesController.cs`](HamrahanSystem/HamrahanSystem.Presntation/Controllers/RolesController.cs), [`AccountController.cs`](HamrahanSystem/HamrahanSystem.Presntation/Controllers/AccountController.cs)
+- **This public demo** - the sample database, the one-command setup scripts, the database-free review mode, and this documentation.
+  Code: [`scripts/`](scripts), [`DemoController.cs`](HamrahanSystem/HamrahanSystem.Presntation/Controllers/DemoController.cs), [`docs/`](docs)
 
-## CV / LinkedIn Summary
-
-> Developed and prepared a portfolio-ready ASP.NET Core MVC portal for optical lens ordering, workflow tracking, and custom product request management, including a reproducible local demo setup backed by SQL Server.
+Note on the commit history: the team worked in a private company repository, and only a few of those commits were brought over here. Work was often shared, so a commit author's name does not always show everyone who worked on that feature.
